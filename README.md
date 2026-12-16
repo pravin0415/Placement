@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0540-single-element-in-a-sorted-array](https://github.com/pravin0415/Placement/tree/master/0540-single-element-in-a-sorted-array) |
 | [0643-maximum-average-subarray-i](https://github.com/pravin0415/Placement/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/pravin0415/Placement/tree/master/0704-binary-search) |
+| [0941-valid-mountain-array](https://github.com/pravin0415/Placement/tree/master/0941-valid-mountain-array) |
 ## Two Pointers
 |  |
 | ------- |

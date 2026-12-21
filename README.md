@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/pravin0415/Placement/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0014-longest-common-prefix](https://github.com/pravin0415/Placement/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/pravin0415/Placement/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/pravin0415/Placement/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/pravin0415/Placement/tree/master/0242-valid-anagram) |
@@ -25,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/pravin0415/Placement/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/pravin0415/Placement/tree/master/0011-container-with-most-water) |
+| [0014-longest-common-prefix](https://github.com/pravin0415/Placement/tree/master/0014-longest-common-prefix) |
 | [0033-search-in-rotated-sorted-array](https://github.com/pravin0415/Placement/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/pravin0415/Placement/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/pravin0415/Placement/tree/master/0035-search-insert-position) |
@@ -152,4 +154,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/pravin0415/Placement/tree/master/0011-container-with-most-water) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/pravin0415/Placement/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->

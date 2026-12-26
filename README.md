@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/pravin0415/Placement/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/pravin0415/Placement/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/pravin0415/Placement/tree/master/0035-search-insert-position) |
+| [0048-rotate-image](https://github.com/pravin0415/Placement/tree/master/0048-rotate-image) |
 | [0075-sort-colors](https://github.com/pravin0415/Placement/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/pravin0415/Placement/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/pravin0415/Placement/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/pravin0415/Placement/tree/master/0048-rotate-image) |
 | [0509-fibonacci-number](https://github.com/pravin0415/Placement/tree/master/0509-fibonacci-number) |
 ## Dynamic Programming
 |  |
@@ -162,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/pravin0415/Placement/tree/master/0048-rotate-image) |
 | [0867-transpose-matrix](https://github.com/pravin0415/Placement/tree/master/0867-transpose-matrix) |
 ## Simulation
 |  |

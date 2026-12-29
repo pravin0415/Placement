@@ -1,12 +1,19 @@
 class Solution {
     public boolean searchMatrix(int[][] arr, int target) {
-        for(int i=0; i<arr.length; i++){
-            for(int j=0; j<arr[0].length; j++){
-                if(arr[i][j] == target){
-                    return true;
-                }
-            }
+       int i=0;
+       int j=arr[0].length-1;
+       while(i<arr.length && j>=0){
+        if(arr[i][j] > target){
+            j--;
         }
-        return false;
+        else if(arr[i][j] < target){
+            i++;
+        }
+        else{
+            return true;
+        }
+       }
+
+     return false;
     }
 }

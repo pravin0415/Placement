@@ -1,42 +1,44 @@
 class Solution {
     public int[] searchRange(int[] nums, int target) {
-        int n = nums.length;
-        int first=-1;
-        int last=-1;
-        int low = 0;
-        int high = n-1;
+        int lo=0;
+        int hi=nums.length-1;
+        int start=-1;
+        int end=-1;
 
-        while(low<=high){
-            int mid = low+(high-low)/2;
+        while(lo<=hi){
+            int mid=lo+(hi-lo)/2;
 
-            if(nums[mid]>target){
-                high = mid-1;
+            if(nums[mid] > target){
+                //go left
+                hi=mid-1;
             }
-            else if(nums[mid]<target){
-                low = mid+1;
+            else if(nums[mid] < target){
+                //go right
+                lo=mid+1;
             }
             else{
-                first = mid;
-                high = mid-1;
+                start=mid;
+                hi=mid-1;
             }
         }
+        lo=0;
+        hi=nums.length-1;
+        while(lo<=hi){
+            int mid=lo+(hi-lo)/2;
 
-        low=0;
-        high=n-1;
-        while(low<=high){
-            int mid = low+(high-low)/2;
-
-            if(nums[mid]>target){
-                high = mid-1;
+            if(nums[mid] > target){
+                //go left
+                hi=mid-1;
             }
-            else if(nums[mid]<target){
-                low = mid+1;
+            else if(nums[mid] < target){
+                //go right
+                lo=mid+1;
             }
             else{
-                last = mid;
-                low = mid+1;
+                end=mid;
+                lo=mid+1;
             }
         }
-        return new int[]{first,last};
+        return new int[]{start,end};
     }
 }

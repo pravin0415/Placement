@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/pravin0415/Placement/tree/master/0240-search-a-2d-matrix-ii) |
 | [0283-move-zeroes](https://github.com/pravin0415/Placement/tree/master/0283-move-zeroes) |
 | [0540-single-element-in-a-sorted-array](https://github.com/pravin0415/Placement/tree/master/0540-single-element-in-a-sorted-array) |
+| [0560-subarray-sum-equals-k](https://github.com/pravin0415/Placement/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/pravin0415/Placement/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/pravin0415/Placement/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/pravin0415/Placement/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/pravin0415/Placement/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/pravin0415/Placement/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/pravin0415/Placement/tree/master/0387-first-unique-character-in-a-string) |
+| [0560-subarray-sum-equals-k](https://github.com/pravin0415/Placement/tree/master/0560-subarray-sum-equals-k) |
 ## Math
 |  |
 | ------- |
@@ -121,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/pravin0415/Placement/tree/master/0209-minimum-size-subarray-sum) |
+| [0560-subarray-sum-equals-k](https://github.com/pravin0415/Placement/tree/master/0560-subarray-sum-equals-k) |
 ## Divide and Conquer
 |  |
 | ------- |
